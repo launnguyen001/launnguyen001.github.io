@@ -1,335 +1,105 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>History Travel</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="fontawesome-free-6.7.2-web/css/all.min.css">
-    <link rel="shortcut icon" href="img/logo2.jpg" type="image/x-icon">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nguyễn Ngọc Lầu — IT student, Backend / Software Developer Intern candidate. Projects in Java, Spring Boot, Laravel, .NET and Android.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Nguyễn Ngọc Lầu | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-    <div class="hd-panel">
-        <a href="index.html">History Travel</a>
-    </div>
-    <header>
-        <ul class="menu">
-            <li>
-                <a href="#">TIME LINE</a>
-                <ul class="submenu">
-                    <li><a href="vanlang.html">Văn Lang</a></li>
-                    <li><a href="aulac.html">Âu Lạc</a></li>
-                    <li><a href="bacthuoc1.html">Bắc thuộc lần I</a></li>
-                    <li><a href="haibatrung.html">Hai Bà Trưng</a></li>
-                    <li><a href="bacthuoc2.html">Bắc thuộc lần II</a></li>
-                    <li><a href="vanxuan.html">Nhà Tiền Lý</a></li>
-                    <li><a href="bacthuoc3.html">Bắc thuộc lần III</a></li>
-                    <li><a href="hokhuc.html">Họ Khúc</a></li>
-                    <li><a href="hoduong.html">Họ Dương</a></li>
-                    <li><a href="hongo.html">Nhà Ngô</a></li>
-                    <li><a href="hodinh.html">Nhà Đinh</a></li>
-                    <li><a href="tienle.html">Nhà Tiền Lê</a></li>
-                    <li><a href="ly.html">Nhà Lý</a></li>
-                    <li><a href="tran.html">Nhà Trần</a></li>
-                    <li><a href="ho.html">Nhà Hồ</a></li>
-                    <li><a href="bacthuoc4.html">Bắc thuộc lần IV</a></li>
-                    <li><a href="haule.html">Nhà Hậu Lê</a></li>
-                    <li><a href="mac.html">Nhà Mạc</a></li>
-                    <li><a href="letrunghung.html">Lê Trung Hưng</a></li>
-                    <li><a href="tayson.html">Tây Sơn</a></li>
-                    <li><a href="nguyen.html">Nhà Nguyễn</a></li>
-                    <li><a href="baodai.html">Quốc gia Việt Nam</a></li>
-                    <li><a href="vietnam.html">Việt Nam</a></li>
-                </ul>
-            </li>
-            <li>
-                <a href="#">SERVICES</a>
-                <ul class="submenu">
-                    <li><a href="#">Web Designs</a></li>
-                    <li><a href="#">Dev</a></li>
-                    <li><a href="#">...</a></li>
-                </ul>
-            </li>
-            <li><a href="contact.html">CONTACT</a></li>
-            <li><a href="author.html">AUTHOR</a></li>
-            <li><a href="donate.html">DONATE</a></li>
-        </ul>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">NL</span><span>NGUYỄN NGỌC LẦU</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Profile</a>
+      <a href="home.html">Home <span aria-hidden="true">↗</span></a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/launnguyen001" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </header>
 
-    <main>
-
-        <!-- 🏺 Thời kỳ Cổ đại -->
-        <section class="board">
-            <h1><i class="fa-solid fa-dragon"></i> Thời kỳ Cổ đại <i class="fa-solid fa-dragon"></i></h1>
-
-            <div class="container">
-                <div class="box">
-                    <div class="img"><a href="vanlang.html"><img src="img/vanlang2.jpg" alt="Văn Lang"></a></div>
-                    <div class="title">
-                        <h2>Văn Lang</h2>
-                        <h3>[ 2879 TCN – 258 TCN ]</h3>
-                        <p>Nhà nước đầu tiên của người Việt, do Hùng Vương I lập.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="aulac.html"><img src="img/aulac.jpg" alt="Âu Lạc"></a></div>
-                    <div class="title">
-                        <h2>Âu Lạc</h2>
-                        <h3>[ 257 TCN – 179 TCN ]</h3>
-                        <p>Do An Dương Vương sáng lập sau khi thống nhất Văn Lang – Âu Việt.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ⚔️ Thời kỳ Bắc thuộc -->
-        <section class="board">
-            <h1><i class="fa-solid fa-fire"></i> Thời kỳ Bắc thuộc <i class="fa-solid fa-fire"></i></h1>
-
-            <div class="container">
-                <div class="box">
-                    <div class="img"><a href="bacthuoc1.html"><img src="img/bacthuoc1.png" alt="Bắc thuộc lần I"></a></div>
-                    <div class="title">
-                        <h2>Bắc thuộc lần I</h2>
-                        <h3>[ 179 TCN – 40 ]</h3>
-                        <p>Triệu Đà lập Nam Việt, sau bị nhà Hán thôn tính.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="haibatrung.html"><img src="img/haibatrung.jpg" alt="Khởi nghĩa Hai Bà Trưng"></a></div>
-                    <div class="title">
-                        <h2>Hai Bà Trưng</h2>
-                        <h3>[ 40 – 43 ]</h3>
-                        <p>Hai Bà Trưng khởi nghĩa chống Hán, lập quốc độc lập ngắn ngủi.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="bacthuoc2.html"><img src="img/bacthuoc1.png" alt="Bắc thuộc lần II"></a></div>
-                    <div class="title">
-                        <h2>Bắc thuộc lần II</h2>
-                        <h3>[ 43 – 544 ]</h3>
-                        <p>Giai đoạn chịu ách đô hộ của các triều Hán – Ngô – Tấn – Lương.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="vanxuan.html"><img src="img/lybi.jpg" alt="Nhà Tiền Lý"></a></div>
-                    <div class="title">
-                        <h2>Nhà Tiền Lý</h2>
-                        <h3>[ 544 – 602 ]</h3>
-                        <p>Lý Bí (Lý Nam Đế) lập nước Vạn Xuân, xưng Hoàng đế đầu tiên.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="bacthuoc3.html"><img src="img/bacthuoc1.png" alt="Bắc thuộc lần III"></a></div>
-                    <div class="title">
-                        <h2>Bắc thuộc lần III</h2>
-                        <h3>[ 602 – 905 ]</h3>
-                        <p>Nhà Tùy và Đường đô hộ, kết thúc bằng khởi nghĩa họ Khúc.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ⚜️ Thời kỳ Tự chủ – Quân chủ phong kiến -->
-        <section class="board">
-            <h1><i class="fa-solid fa-crown"></i> Thời kỳ Tự chủ – Quân chủ phong kiến <i class="fa-solid fa-crown"></i></h1>
-
-            <div class="container">
-                <div class="box">
-                    <div class="img"><a href="hokhuc.html"><img src="img/khucthuadu.jpg" alt="Họ Khúc"></a></div>
-                    <div class="title">
-                        <h2>Họ Khúc</h2>
-                        <h3>[ 905 – 930 ]</h3>
-                        <p>Khúc Thừa Dụ giành quyền tự chủ từ nhà Đường.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="hoduong.html"><img src="img/duongdinhnghe.jpg" alt="Dương Đình Nghệ"></a></div>
-                    <div class="title">
-                        <h2>Họ Dương</h2>
-                        <h3>[ 931 – 938 ]</h3>
-                        <p>Dương Đình Nghệ kế tục họ Khúc, củng cố nền tự chủ.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="hongo.html"><img src="img/ngoquyen.jpg" alt="Ngô Quyền"></a></div>
-                    <div class="title">
-                        <h2>Nhà Ngô</h2>
-                        <h3>[ 939 – 965 ]</h3>
-                        <p>Ngô Quyền đánh tan quân Nam Hán, mở đầu thời kỳ độc lập lâu dài.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="hodinh.html"><img src="img/dinhbolinh.jpg" alt="Nhà Đinh"></a></div>
-                    <div class="title">
-                        <h2>Nhà Đinh</h2>
-                        <h3>[ 968 – 980 ]</h3>
-                        <p>Đinh Bộ Lĩnh thống nhất đất nước, xưng Đinh Tiên Hoàng.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="tienle.html"><img src="img/lehoan.jpg" alt="Nhà Tiền Lê"></a></div>
-                    <div class="title">
-                        <h2>Nhà Tiền Lê</h2>
-                        <h3>[ 980 – 1009 ]</h3>
-                        <p>Lê Hoàn lên ngôi, đánh thắng quân Tống, giữ vững độc lập.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="ly.html"><img src="img/lyconguan.jpg" alt="Nhà Lý"></a></div>
-                    <div class="title">
-                        <h2>Nhà Lý</h2>
-                        <h3>[ 1009 – 1225 ]</h3>
-                        <p>Lý Công Uẩn dời đô ra Thăng Long, mở thời kỳ thịnh trị.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container">
-                <div class="box">
-                    <div class="img"><a href="tran.html"><img src="img/tranthaitong.jpg" alt="Nhà Trần"></a></div>
-                    <div class="title">
-                        <h2>Nhà Trần</h2>
-                        <h3>[ 1225 – 1400 ]</h3>
-                        <p>Trần Thái Tông sáng lập, ba lần chiến thắng quân Nguyên Mông.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="ho.html"><img src="img/hoquyly.jpg" alt="Nhà Hồ"></a></div>
-                    <div class="title">
-                        <h2>Nhà Hồ</h2>
-                        <h3>[ 1400 – 1407 ]</h3>
-                        <p>Hồ Quý Ly cải cách mạnh mẽ nhưng thất bại trước quân Minh.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="bacthuoc4.html"><img src="img/bacthuoc1.png" alt="Minh đô hộ"></a></div>
-                    <div class="title">
-                        <h2>Bắc thuộc lần IV</h2>
-                        <h3>[ 1407 – 1427 ]</h3>
-                        <p>Thời kỳ bị nhà Minh xâm lược, kết thúc bằng khởi nghĩa Lam Sơn.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="haule.html"><img src="img/leloi.jpg" alt="Nhà Hậu Lê"></a></div>
-                    <div class="title">
-                        <h2>Nhà Hậu Lê (Lê sơ)</h2>
-                        <h3>[ 1428 – 1527 ]</h3>
-                        <p>Lê Lợi lập triều, đất nước thái bình, phát triển mạnh mẽ.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="mac.html"><img src="img/macdangdung.jpg" alt="Nhà Mạc"></a></div>
-                    <div class="title">
-                        <h2>Nhà Mạc</h2>
-                        <h3>[ 1527 – 1592 ]</h3>
-                        <p>Mạc Đăng Dung lập triều, đối đầu nhà Lê Trung Hưng.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="letrunghung.html"><img src="img/nambactrieu.jpg" alt="Lê Trung Hưng"></a></div>
-                    <div class="title">
-                        <h2>Lê Trung Hưng</h2>
-                        <h3>[ 1533 – 1789 ]</h3>
-                        <p>Phục hồi nhà Lê, thực quyền nằm trong tay chúa Trịnh – chúa Nguyễn.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container">
-                <div class="box">
-                    <div class="img"><a href="tayson.html"><img src="img/quangtrung.jpg" alt="Tây Sơn"></a></div>
-                    <div class="title">
-                        <h2>Tây Sơn</h2>
-                        <h3>[ 1778 – 1802 ]</h3>
-                        <p>Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ khởi nghĩa, thống nhất đất nước.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="nguyen.html"><img src="img/gialong.jpg" alt="Nhà Nguyễn"></a></div>
-                    <div class="title">
-                        <h2>Nhà Nguyễn</h2>
-                        <h3>[ 1802 – 1945 ]</h3>
-                        <p>Gia Long lập triều, triều đại phong kiến cuối cùng của Việt Nam.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 🇻🇳 Thời kỳ Hiện đại -->
-        <section class="board">
-            <h1><i class="fa-solid fa-dove"></i> Thời kỳ Hiện đại <i class="fa-solid fa-dove"></i></h1>
-
-            <div class="container">
-                <div class="box">
-                    <div class="img"><a href="baodai.html"><img src="img/baodai.jpg" alt="Quốc gia Việt Nam"></a></div>
-                    <div class="title">
-                        <h2>Quốc gia Việt Nam</h2>
-                        <h3>[ 1949 – 1955 ]</h3>
-                        <p>Thể chế quân chủ dưới quyền Quốc trưởng Bảo Đại.</p>
-                    </div>
-                </div>
-
-                <div class="box">
-                    <div class="img"><a href="vietnam.html"><img src="img/hcm.jpg" alt="XHCNVN"></a></div>
-                    <div class="title">
-                        <h2>Việt Nam</h2>
-                        <h3>[ 1945 – Nay ]</h3>
-                        <p>Nhà nước cách mạng do Hồ Chí Minh sáng lập.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="ft-panel">
-            <div class="left">
-                <a href="author.html">AUTHOR</a>
-                <a href="contact.html">CONTACT</a>
-                <a href="donate.html">DONATE</a>
-            </div>
-            <div class="right">
-                <p>Follow us on:</p>
-                <div class="item">
-                    <a href="https://x.com/nguyen_lau34780?t=yvtecHyN6UZY3N0oW_YCpQ&s=09" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href="https://www.facebook.com/share/1Ez8Vw9oqf/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="https://www.instagram.com/ln028_?igsh=MWN1dWNycTZ1N3U4bA==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://youtu.be/L-Js97Rhjf4?si=EBS4YOGQ4sgwQnT3" target="_blank"><i class="fa-brands fa-youtube"></i></a>
-                    <a href=""><i class="fa-brands fa-tiktok"></i></a>
-                </div>
-            </div>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> OPEN TO INTERNSHIP OPPORTUNITIES</p>
+        <h1>Hi, I'm <span>Nguyễn Ngọc Lầu.</span><br>Building software with<br><em>purpose &amp; precision.</em></h1>
+        <p class="intro">IT student focused on backend and full-stack development. I enjoy turning business requirements into structured software — from REST APIs and data modeling to distributed service design and user-facing applications.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↓</span></a>
+          <a class="button secondary" href="https://github.com/launnguyen001" target="_blank" rel="noreferrer">View GitHub ↗</a>
         </div>
-        <div class="tag">
-            <h3>╭────────────── ⚔️ ──────────────╮</h3>
-            <h3>🇻🇳 Hoàng Sa và Trường Sa thuộc về Việt Nam. 🇻🇳</h3>
-            <h3>🇻🇳 The Paracel Islands and the Spratly Islands belong to Vietnam. 🇻🇳</h3>
-            <h3>🇻🇳 Les îles Paracels et Spratleys appartiennent au Vietnam. 🇻🇳</h3>
-            <h3>🇻🇳 西沙群岛和南沙群岛属于越南。🇻🇳</h3>
-            <h3>🇻🇳 Острова Парасель и Спратли принадлежат Вьетнаму. 🇻🇳</h3>
-            <h3>╰───────────── ⚔️ ─────────────╯</h3>
+        <div class="hero-meta"><span>VIETNAM</span><span>·</span><span>IT STUDENT</span><span>·</span><span>BACKEND / SOFTWARE INTERN</span></div>
+      </div>
+      <aside class="hero-card">
+        <div class="card-top"><span>PROFILE / 001</span><span class="live-dot">AVAILABLE</span></div>
+        <img class="avatar" src="https://avatars.githubusercontent.com/u/206012122?v=4" alt="GitHub avatar of Nguyễn Ngọc Lầu">
+        <h2>Nguyễn Ngọc Lầu</h2>
+        <p class="role">Software Developer · Intern Candidate</p>
+        <div class="card-line"></div>
+        <div class="stat-row"><span>Primary focus</span><strong>Backend Engineering</strong></div>
+        <div class="stat-row"><span>Also interested in</span><strong>Full-stack · Systems</strong></div>
+        <div class="stat-row"><span>GitHub</span><a href="https://github.com/launnguyen001" target="_blank" rel="noreferrer">@launnguyen001 ↗</a></div>
+        <div class="card-foot">CURIOUS BY DESIGN. ENGINEERED TO LEARN.</div>
+      </aside>
+      <div class="hero-index">PORTFOLIO — 2026</div>
+    </section>
+
+    <section class="ticker" aria-label="Technology areas"><div>JAVA <b>✳</b> SPRING BOOT <b>✳</b> PHP / LARAVEL <b>✳</b> NEXT.JS <b>✳</b> REACT <b>✳</b> .NET <b>✳</b> SQL &amp; NOSQL <b>✳</b> MICROSERVICES <b>✳</b></div></section>
+
+    <section class="section wrap about" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span>WHO I AM</span></div>
+      <div class="about-grid">
+        <h2>More than writing code.<br><span>I care about how systems work.</span></h2>
+        <div class="about-text">
+          <p>My learning path is driven by practical projects. I have explored web applications, Android development, RESTful services, database-backed business workflows, real-time communication and microservices architecture.</p>
+          <p>I pay particular attention to domain boundaries, data consistency, API contracts, authentication, transaction lifecycles and maintainable code structure. I am looking for an internship where I can contribute, learn from experienced engineers and strengthen my software engineering fundamentals.</p>
+          <div class="principles"><span>01 — Understand the domain</span><span>02 — Design clear boundaries</span><span>03 — Verify with tests</span></div>
         </div>
-        <div class="footer-note">
-            <hr><br>
-            <p>&copy; 2025 History Travel. All rights reserved.</p>
-            <p>[ Designed by <strong>Nguyen Ngoc Lau</strong> — Educational & Cultural Research Project ]</p>
-        </div>
-    </footer>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-label"><span>02 / SELECTED WORK</span><span>PROJECTS &amp; REPOSITORIES</span></div>
+      <div class="section-heading"><h2>Things I've <span>built &amp; explored.</span></h2><p>A selection of academic, personal and ongoing engineering projects. Open each repository for source code and implementation details.</p></div>
+      <div class="project-grid">
+        <article class="project featured"><div class="project-top"><span class="project-no">01 / FEATURED</span><span class="status ongoing">IN DEVELOPMENT</span></div><h3>Multi-vendor Marketplace</h3><p>Java &amp; Spring Boot microservices platform designed around six service boundaries. Covers product, user, shipping, admin, order and chat domains, with explicit ownership rules and API/event integration. Finance is modeled as a module inside Order Service, not a seventh service.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>PostgreSQL</span><span>MariaDB</span><span>MongoDB</span><span>Redis</span><span>Kafka</span></div><a class="project-link" href="https://github.com/launnguyen001/NguyenNgocLau-MicroServices-jvSpring" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project featured"><div class="project-top"><span class="project-no">02 / FEATURED</span><span class="status ongoing">IN DEVELOPMENT</span></div><h3>FinaTec — Personal Finance</h3><p>Privacy-focused finance application built with Expo and TypeScript. Explores ledger-based accounting, assets, liabilities, precise financial records, layered architecture and encrypted local persistence with SQLCipher.</p><div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>SQLCipher</span><span>SQLite</span></div><a class="project-link" href="https://github.com/launnguyen001/FinaTec" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">03</span><span class="status">PROJECT</span></div><h3>Car Dealer Management</h3><p>Full-stack dealership workflow for vehicle inventory, customers, orders, contracts, invoices, payments, test-drive scheduling, reporting and real-time chat. Uses REST APIs and WebSocket messaging.</p><div class="tags"><span>Java 21</span><span>Spring Boot</span><span>Next.js</span><span>TypeScript</span><span>MariaDB</span><span>MongoDB</span><span>Redis</span></div><a class="project-link" href="https://github.com/launnguyen001/JavaSpringbootCarDealer" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">04</span><span class="status">PROJECT</span></div><h3>ReActShop — E-commerce</h3><p>Full-stack commerce application with Laravel backend and Next.js frontend. Repository documentation covers API setup, environment configuration, Redis, queue workers and local/DDEV workflows.</p><div class="tags"><span>Laravel 12</span><span>PHP</span><span>Next.js</span><span>React</span><span>Redux</span><span>Redis</span></div><a class="project-link" href="https://github.com/launnguyen001/ReActShop" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">05</span><span class="status">ACADEMIC</span></div><h3>Mini Supermarket Management</h3><p>Client-server retail management coursework. ASP.NET Core Web API exposes category and role CRUD/search endpoints; a .NET WinForms client consumes the API asynchronously through HttpClient.</p><div class="tags"><span>C#</span><span>.NET 8</span><span>ASP.NET Core</span><span>REST API</span><span>WinForms</span></div><a class="project-link" href="https://github.com/launnguyen001/ASP.NET_Csharp_Market" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">06</span><span class="status">ACADEMIC</span></div><h3>Course Management Android</h3><p>Android application for students to browse courses, register and cancel enrollment, and for admins to manage course data. Uses local Room persistence and a layered/MVC-style structure.</p><div class="tags"><span>Java</span><span>Android</span><span>Room</span><span>Gradle</span><span>XML</span></div><a class="project-link" href="https://github.com/launnguyen001/course-management-android" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">07</span><span class="status">WEB PROJECT</span></div><h3>PHP E-Commerce</h3><p>Earlier PHP e-commerce web project. Repository README currently provides only a brief project label; details are intentionally kept concise until the implementation is documented.</p><div class="tags"><span>PHP</span><span>E-commerce</span></div><a class="project-link" href="https://github.com/launnguyen001/WEB_NguyenNgocLau" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">08</span><span class="status">EXPLORATION</span></div><h3>LaravelShop</h3><p>Laravel repository and framework workspace. Project-specific business features are not described in the current README.</p><div class="tags"><span>PHP</span><span>Laravel</span></div><a class="project-link" href="https://github.com/launnguyen001/LaravelShop" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">09</span><span class="status">REPOSITORY</span></div><h3>AndroidShop</h3><p>Android shop repository. A project README was not available during this portfolio review, so implementation details are not asserted here.</p><div class="tags"><span>Android</span></div><a class="project-link" href="https://github.com/launnguyen001/AndroidShop" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project"><div class="project-top"><span class="project-no">10</span><span class="status">EXPLORATION</span></div><h3>Legendary Java Spring</h3><p>Java/Spring repository for ongoing experiments and portfolio development. Review the source tree for its current implementation scope.</p><div class="tags"><span>Java</span><span>Spring</span></div><a class="project-link" href="https://github.com/launnguyen001/legendary--jv-spring" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+        <article class="project compact"><div class="project-top"><span class="project-no">11</span><span class="status">WORKSPACE</span></div><h3>Legendary Java Spring — Offi</h3><p>Additional repository currently has no source files. Listed for completeness, not presented as a completed project.</p><a class="project-link" href="https://github.com/launnguyen001/legendary--jv-spring-offi" target="_blank" rel="noreferrer">View repository <b>↗</b></a></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills"><div class="wrap">
+      <div class="section-label"><span>03 / TOOLKIT</span><span>TECHNICAL SKILLS</span></div>
+      <div class="section-heading"><h2>Tools I work <span>with.</span></h2><p>Technologies reflected in my repositories and hands-on project work.</p></div>
+      <div class="skill-grid">
+        <div class="skill"><span class="skill-icon">⌘</span><h3>Languages</h3><p>Java · PHP · TypeScript · JavaScript · C# · SQL</p></div>
+        <div class="skill"><span class="skill-icon">▤</span><h3>Backend</h3><p>Spring Boot · Laravel · ASP.NET Core · REST API · WebSocket</p></div>
+        <div class="skill"><span class="skill-icon">◈</span><h3>Frontend &amp; Mobile</h3><p>Next.js · React · React Native · Android · HTML · CSS</p></div>
+        <div class="skill"><span class="skill-icon">▦</span><h3>Data &amp; Infrastructure</h3><p>MariaDB / MySQL · PostgreSQL · MongoDB · Redis · Kafka · DDEV / Docker</p></div>
+        <div class="skill"><span class="skill-icon">⌁</span><h3>Engineering</h3><p>Layered architecture · Microservices · Domain modeling · JWT · SQL migrations</p></div>
+        <div class="skill"><span class="skill-icon">✓</span><h3>Quality &amp; Workflow</h3><p>JUnit · Mockito · Git / GitHub · CI workflows · API documentation</p></div>
+      </div>
+      <p class="skill-note">Skill list reflects tools used or explored in project repositories; proficiency varies by technology.</p>
+    </div></section>
+
+    <section class="section wrap approach"><div class="section-label"><span>04 / HOW I THINK</span><span>ENGINEERING APPROACH</span></div><div class="approach-grid"><h2>Good software starts<br>with <span>good decisions.</span></h2><div class="approach-list"><div><b>01</b><p><strong>Domain first</strong><br>Understand actors, workflows, invariants and business rules before choosing implementation details.</p></div><div><b>02</b><p><strong>Clear boundaries</strong><br>Separate responsibilities across layers and services; define explicit contracts for integration.</p></div><div><b>03</b><p><strong>Data integrity</strong><br>Pay attention to transactions, state transitions, idempotency and traceable financial records.</p></div><div><b>04</b><p><strong>Continuous learning</strong><br>Use implementation, testing, review and documentation to improve engineering judgment.</p></div></div></div></section>
+
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Looking for an intern<br>who loves to <em>learn by building?</em></h2><p class="contact-copy">I'm open to Backend Developer, Java Developer and Software Engineer internship opportunities.</p></div><div class="contact-links"><a href="mailto:">Email <span>Update email address ↗</span></a><a href="https://github.com/launnguyen001" target="_blank" rel="noreferrer">GitHub <span>@launnguyen001 ↗</span></a><a href="https://www.facebook.com/share/1Ez8Vw9oqf/" target="_blank" rel="noreferrer">Facebook <span>Connect ↗</span></a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><a class="brand" href="index.html"><span class="brand-mark">NL</span><span>NGUYỄN NGỌC LẦU</span></a><span>Designed &amp; built with curiosity. © 2026</span><a href="#top">BACK TO TOP ↑</a></div></footer>
 </body>
 </html>
