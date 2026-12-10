@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-search]').forEach(input=>input.addEventListener('input',()=>{const q=input.value.toLowerCase();document.querySelectorAll('[data-row]').forEach(row=>row.hidden=!row.innerText.toLowerCase().includes(q))}));
